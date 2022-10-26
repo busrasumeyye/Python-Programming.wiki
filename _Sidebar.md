@@ -1,2 +1,0 @@
-# Excel Upload
-https://studentcankayaedutr-my.sharepoint.com/:x:/r/personal/c1811056_student_cankaya_edu_tr/Documents/[Kitap.xlsx](https://studentcankayaedutr-my.sharepoint.com/:x:/r/personal/c1811056_student_cankaya_edu_tr/Documents/Kitap.xlsx?d=w34696844ab6247019e6fd6523654b02c&csf=1&web=1&e=Uq7WWx)?d=w34696844ab6247019e6fd6523654b02c&csf=1&web=1&e=Uq7WWx
